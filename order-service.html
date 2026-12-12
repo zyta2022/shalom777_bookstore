@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>客製化專區與訂購服務｜Shalom777</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header><p><a href="index.html">Shalom777｜基督教二手書與福音文創</a></p>
+    <button class="menu-toggle" type="button" data-menu-toggle aria-controls="site-navigation" aria-expanded="false">開啟導覽</button>
+    <nav class="site-nav" id="site-navigation" aria-label="主要導覽"><ul>
+      <li><a href="index.html">首頁</a></li><li><a href="brand-story.html">品牌故事</a></li><li><a href="authors.html">作者介紹</a></li><li><a href="book-search.html">書籍查詢</a></li><li><a href="gifts.html">福音文創</a></li><li><a href="rare-books.html">絕版書協尋</a></li><li><a href="order-service.html" aria-current="page">客製化專區</a></li><li><a href="budget-cart.html">購物車</a></li>
+    </ul></nav>
+  </header>
+  <main>
+    <h1>客製化專區</h1>
+    <section class="page-feature custom-service-feature" aria-labelledby="service-feature-heading">
+      <div class="page-feature__copy">
+        <h2 id="service-feature-heading">從需求開始了解客製化</h2>
+        <p>可先瀏覽福音文創商品與需求欄位示意。是否可製作、商品規格、數量、交期與報價均需由品牌確認；本站表單不會傳送資料。</p>
+        <a class="page-feature__action" href="#custom-order">前往客製化需求表單</a>
+        <a class="page-feature__action service-feature__order-link" href="gifts.html#customer-form-heading">查看文創商品訂購資料</a>
+      </div>
+      <figure class="page-feature__visual custom-service-feature__visual"><img src="image/gifts/客製化經文卡片.jpg" alt="多款以十字架圖樣呈現的祝福卡片商品" width="500" height="500" loading="eager" decoding="async"></figure>
+    </section>
+    <section class="order-process" aria-labelledby="steps-heading">
+      <h2 id="steps-heading">訂購流程</h2>
+      <ol class="order-process__steps" aria-label="四步訂購流程">
+        <li class="order-process__step">
+          <span class="order-process__number" aria-hidden="true">01</span>
+          <h3>選擇商品或提出需求</h3>
+          <p>瀏覽客製化商品與範例，選擇感興趣的品項，或提出需求。</p>
+        </li>
+        <li class="order-process__step">
+          <span class="order-process__number" aria-hidden="true">02</span>
+          <h3>填寫訂購需求</h3>
+          <p>填寫需求表單，提供商品類型、經文內容、數量與相關資訊。</p>
+        </li>
+        <li class="order-process__step">
+          <span class="order-process__number" aria-hidden="true">03</span>
+          <h3>確認商品內容</h3>
+          <p>由品牌確認可提供的樣式、客製內容、價格與訂購細節。</p>
+        </li>
+        <li class="order-process__step">
+          <span class="order-process__number" aria-hidden="true">04</span>
+          <h3>完成訂購</h3>
+          <p>確認細節後，依品牌提供的正式資訊進行後續洽詢。</p>
+        </li>
+      </ol>
+    </section>
+    <section class="custom-service-products" aria-labelledby="custom-products-heading">
+      <h2 id="custom-products-heading">客製化商品與範例</h2>
+      <p>以下為網站現有圖片素材與需求欄位示意；商品是否提供客製、可製作內容及相關條件尚待品牌確認。</p>
+      <article>
+        <img src="image/gifts/客製化經文卡片.jpg" alt="多款以十字架圖樣呈現的祝福卡片商品" width="500" height="500" loading="lazy" decoding="async">
+        <h3>客製化經文卡片</h3>
+        <p>卡片設計、紙材、內容與供應方式待品牌確認。</p>
+        <a href="gifts.html#gift-products">瀏覽文創商品資訊</a>
+      </article>
+      <article>
+        <img src="image/gifts/信仰主題禮品.jpg" alt="木桌上展示十字架造型禮品、馬克杯與帆布袋" width="1536" height="1024" loading="lazy" decoding="async">
+        <h3>信仰主題禮品</h3>
+        <p>商品內容、規格與客製方式待品牌確認。</p>
+        <a href="gifts.html#gift-products">瀏覽文創商品資訊</a>
+      </article>
+    </section>
+    <section id="custom-order" aria-labelledby="custom-heading">
+      <h2 id="custom-heading">客製化需求表單</h2>
+      <p>請填寫需求供前端預覽；資料不會保存或傳送。商品是否可製作、規格與報價仍需由品牌確認。</p>
+      <form id="custom-gift-form">
+        <p><label for="gift-type">商品類型</label><select id="gift-type" name="gift-type" required><option value="">請選擇</option><option value="bookmark">福音書籤</option><option value="mug">福音馬克杯</option><option value="tote">福音帆布袋</option><option value="card">客製化經文卡片</option><option value="faith-gift">其他信仰主題禮品</option></select></p>
+        <p><label for="custom-text">客製化文字</label><input type="text" id="custom-text" name="custom-text"></p>
+        <p><label for="verse-content">經文內容</label><textarea id="verse-content" name="verse-content" rows="3"></textarea></p>
+        <p><label for="gift-quantity">商品數量</label><input type="number" id="gift-quantity" name="gift-quantity" min="1"></p>
+        <p><label for="gift-budget">預算範圍（新臺幣）</label><input type="text" id="gift-budget" name="gift-budget"></p>
+        <p><label for="contact-info">顧客聯絡方式</label><input type="text" id="contact-info" name="contact-info" required></p>
+        <p><label for="gift-description">需求描述</label><textarea id="gift-description" name="gift-description" rows="5"></textarea></p>
+        <button type="submit">預覽需求（不會送出）</button>
+      </form>
+      <p id="custom-gift-status" role="status" aria-live="polite">此表單僅供前端示範；需求資料不會保存或傳送。</p>
+    </section>
+    <section aria-labelledby="delivery-heading"><h2 id="delivery-heading">配送與需求說明</h2><p>運費、配送範圍、付款方式與訂單處理時間尚待品牌公告；表單送出不代表訂單成立。</p></section>
+    <section aria-labelledby="support-heading"><h2 id="support-heading">客服資訊</h2><p>客服資訊為示意內容，請查看<a href="about.html#contact">聯絡我們</a>頁。</p></section>
+  </main>
+  <footer><p>Shalom777｜目前未提供真實付款及訂單傳送功能。</p><p><a href="order-service.html">客製化專區</a>｜<a href="about.html#contact">聯絡我們</a></p><p>© Shalom777。保留所有權利。</p></footer>
+</body>
+</html>

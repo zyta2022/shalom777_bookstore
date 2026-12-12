@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>作者介紹｜Shalom777</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header><p><a href="index.html">Shalom777｜基督教二手書與福音文創</a></p>
+    <button class="menu-toggle" type="button" data-menu-toggle aria-controls="site-navigation" aria-expanded="false">開啟導覽</button>
+    <nav class="site-nav" id="site-navigation" aria-label="主要導覽"><ul>
+      <li><a href="index.html">首頁</a></li>
+      <li><a href="brand-story.html">品牌故事</a></li>
+      <li><a href="authors.html" aria-current="page">作者介紹</a></li>
+      <li><a href="book-search.html">書籍查詢</a></li>
+      <li><a href="gifts.html">福音文創</a></li>
+      <li><a href="rare-books.html">絕版書協尋</a></li>
+      <li><a href="order-service.html">客製化專區</a></li>
+      <li><a href="budget-cart.html">購物車</a></li>
+    </ul></nav>
+  </header>
+  <main>
+    <h1>作者介紹</h1>
+    <section class="authors-slogan" aria-label="Shalom777 作者介紹標語">
+      <p class="authors-slogan__primary">認識作者，從著作延伸閱讀</p>
+    </section>
+    <section id="author-search-section" class="authors-search" aria-labelledby="author-search-heading">
+      <h2 id="author-search-heading">搜尋作者</h2>
+      <form id="author-search-form" class="author-search-form">
+        <label for="author-search-input">作者名稱</label>
+        <input type="search" id="author-search-input" name="author-search" autocomplete="off">
+        <button type="submit">搜尋</button>
+        <button type="reset">清除</button>
+      </form>
+      <p id="author-search-status" role="status" aria-live="polite">輸入作者名稱後搜尋。</p>
+      <div id="author-search-results" class="author-search-results" aria-label="作者搜尋結果"></div>
+      <noscript><p>請啟用 JavaScript 以搜尋作者及切換作者介紹。</p></noscript>
+    </section>
+    <section id="selected-author-panel" aria-labelledby="selected-author-heading" data-default-author-id="david-pawson">
+      <h2 id="selected-author-heading">目前選取作者</h2>
+      <p id="author-selection-help">選取作者後，這裡會顯示作者介紹與本站目前可確認關聯的著作。價格與可供數量為前端示意資料。</p>
+      <div id="selected-author-content"></div>
+      <noscript><p>請啟用 JavaScript 以查看作者詳細介紹與著作。</p></noscript>
+    </section>
+    <section id="author-picker" aria-labelledby="all-authors-heading">
+      <h2 id="all-authors-heading">所有作者</h2>
+      <p>選擇作者圖片即可切換上方介紹。帶有身分待確認說明的素材仍需人工核對。</p>
+      <div id="author-picker-grid" class="author-picker-grid" aria-label="選擇作者"></div>
+    </section>
+  </main>
+  <footer>
+    <p>Shalom777｜作者與書籍資訊將依確認資料更新。</p>
+    <p><a href="book-search.html">書籍查詢</a>｜<a href="order-service.html">客製化專區</a>｜<a href="about.html#contact">聯絡我們</a></p>
+    <p>© Shalom777。保留所有權利。</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>購物車｜Shalom777</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header><p><a href="index.html">Shalom777｜基督教二手書與福音文創</a></p>
+    <button class="menu-toggle" type="button" data-menu-toggle aria-controls="site-navigation" aria-expanded="false">開啟導覽</button>
+    <nav class="site-nav" id="site-navigation" aria-label="主要導覽"><ul>
+      <li><a href="index.html">首頁</a></li><li><a href="brand-story.html">品牌故事</a></li><li><a href="authors.html">作者介紹</a></li><li><a href="book-search.html">書籍查詢</a></li><li><a href="gifts.html">福音文創</a></li><li><a href="rare-books.html">絕版書協尋</a></li><li><a href="order-service.html">客製化專區</a></li><li><a href="budget-cart.html" aria-current="page">購物車</a></li>
+    </ul></nav>
+  </header>
+  <main>
+    <h1>購物車</h1>
+    <section class="budget-settings" aria-labelledby="budget-form-heading">
+      <h2 id="budget-form-heading">設定預算與偏好</h2>
+      <p>可設定預算及商品偏好作為個人參考。本頁不執行商品配對或推薦，也不會保存這些設定；書籍仍為示意資料，文創價格與庫存依商品頁初始資料。</p>
+      <form id="budget-form">
+        <p><label for="budget-amount">預算金額（新臺幣）</label><input type="number" id="budget-amount" name="budget-amount" min="1" step="1" required></p>
+        <p><label for="item-quantity">商品數量</label><input type="number" id="item-quantity" name="item-quantity" min="1" step="1" required></p>
+        <details class="budget-preferences">
+          <summary>商品偏好</summary>
+          <p><label for="product-type">商品類型</label><select id="product-type" name="product-type"><option value="">不限</option><option value="books">二手書籍</option><option value="rare-books">絕版書（尚無已確認商品）</option><option value="gifts">福音文創</option><option value="both">書籍與文創</option></select></p>
+          <p><label for="book-category">書籍分類</label><select id="book-category" name="book-category"><option value="">不限</option><option value="theology">神學</option><option value="devotion">靈修</option><option value="bible">聖經研究</option><option value="faith">信仰生活</option><option value="literature">基督教文學</option><option value="other">其他</option></select></p>
+          <p><label for="author-preference">作者偏好</label><input type="text" id="author-preference" name="author-preference"></p>
+        </details>
+        <button type="submit">檢視設定摘要</button>
+      </form>
+      <p id="budget-settings-status" role="status" aria-live="polite">設定僅供本頁參考，不會執行配對、產生推薦或儲存。</p>
+      <a class="budget-settings__cart-link" href="#cart-heading">查看購物車商品</a>
+    </section>
+    <section class="cart-list-section" aria-labelledby="cart-heading"><h2 id="cart-heading">購物車商品列表</h2>
+      <p id="cart-empty-status" role="status" aria-live="polite">購物車目前沒有商品。</p>
+      <table id="cart-table">
+        <caption>購物車項目</caption>
+        <thead><tr><th scope="col">商品圖片</th><th scope="col">商品名稱</th><th scope="col">商品單價</th><th scope="col">商品數量</th><th scope="col">商品小計</th><th scope="col">操作</th></tr></thead>
+        <tbody></tbody>
+      </table>
+      <div id="cart-summary" class="cart-summary" aria-live="polite" aria-label="購物車總計">
+        <p>商品數量總計：<strong id="cart-total-quantity">0 件</strong></p>
+        <p>金額總計：<strong id="cart-total-amount">NT$ 0</strong></p>
+        <p id="cart-summary-note" class="cart-summary__note">文創商品庫存僅為本機初始資料，未連接即時庫存服務。</p>
+      </div>
+    </section>
+    <section aria-labelledby="cart-actions-heading"><h2 id="cart-actions-heading">購物車操作</h2>
+      <button type="button" data-cart-action="clear">清空購物車</button>
+      <button type="button" data-cart-action="undo">復原</button>
+      <button type="button" data-cart-action="redo">重做</button>
+      <a href="order-service.html">前往客製化專區與訂購介面</a>
+    </section>
+  </main>
+  <footer><p>Shalom777｜書籍資料為前端示意；文創庫存為本機初始資料，不提供即時同步。</p><p><a href="order-service.html">客製化專區</a>｜<a href="about.html#contact">聯絡我們</a></p><p>© Shalom777。保留所有權利。</p></footer>
+</body>
+</html>

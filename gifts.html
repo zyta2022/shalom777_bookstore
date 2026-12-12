@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>福音文創禮品｜Shalom777</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header><p><a href="index.html">Shalom777｜基督教二手書與福音文創</a></p>
+    <button class="menu-toggle" type="button" data-menu-toggle aria-controls="site-navigation" aria-expanded="false">開啟導覽</button>
+    <nav class="site-nav" id="site-navigation" aria-label="主要導覽"><ul>
+      <li><a href="index.html">首頁</a></li><li><a href="brand-story.html">品牌故事</a></li><li><a href="authors.html">作者介紹</a></li><li><a href="book-search.html">書籍查詢</a></li><li><a href="gifts.html" aria-current="page">福音文創</a></li><li><a href="rare-books.html">絕版書協尋</a></li><li><a href="order-service.html">客製化專區</a></li><li><a href="budget-cart.html">購物車</a></li>
+    </ul></nav>
+  </header>
+  <main>
+    <h1>福音文創禮品</h1>
+    <section id="gift-products" aria-labelledby="gift-list-heading">
+      <h2 id="gift-list-heading">文創商品</h2>
+      <p>8 款商品依現有圖片分別展示，售價與庫存依商品資料列示，庫存為本機初始資料。</p>
+      <p id="gift-result-status" role="status" aria-live="polite">載入商品資料中……</p>
+      <div id="gift-product-list" class="gift-category-grid" aria-label="福音文創商品分類">
+        <section class="gift-category-section" id="gift-bookmark-category" aria-labelledby="gift-bookmark-heading">
+          <h3 id="gift-bookmark-heading">福音書籤</h3>
+          <div id="gift-bookmark-products" class="gift-product-grid" aria-label="福音書籤商品"></div>
+        </section>
+        <section class="gift-category-section" id="gift-mug-category" aria-labelledby="gift-mug-heading">
+          <h3 id="gift-mug-heading">福音馬克杯</h3>
+          <div id="gift-mug-products" class="gift-product-grid" aria-label="福音馬克杯商品"></div>
+        </section>
+        <section class="gift-category-section" id="gift-tote-category" aria-labelledby="gift-tote-heading">
+          <h3 id="gift-tote-heading">福音帆布袋</h3>
+          <div id="gift-tote-products" class="gift-product-grid" aria-label="福音帆布袋商品"></div>
+        </section>
+      </div>
+      <noscript><p>請啟用 JavaScript 以瀏覽 8 款獨立商品及其互動功能。</p></noscript>
+    </section>
+    <section aria-labelledby="order-summary-heading">
+      <h2 id="order-summary-heading">商品訂購摘要</h2>
+      <p>若本機購物車有商品，訂購欄位會帶入前端摘要；摘要不代表已成立訂單。</p>
+    </section>
+    <section aria-labelledby="customer-form-heading">
+      <h2 id="customer-form-heading">訂購資料與需求檢查</h2>
+      <p>此表單保留原有欄位驗證與訂購摘要功能，尚未連接訂單儲存、傳送或付款服務。請勿輸入真實個人資料。</p>
+      <form id="order-form">
+        <p><label for="order-name">顧客姓名</label><input type="text" id="order-name" name="order-name" autocomplete="name" required></p>
+        <p><label for="order-email">電子郵件</label><input type="email" id="order-email" name="order-email" autocomplete="email" required></p>
+        <p><label for="order-phone">聯絡電話</label><input type="tel" id="order-phone" name="order-phone" autocomplete="tel" required></p>
+        <p><label for="order-address">聯絡地址</label><input type="text" id="order-address" name="order-address" autocomplete="street-address" required></p>
+        <p><label for="order-products">訂購商品</label><textarea id="order-products" name="order-products" rows="3" required></textarea></p>
+        <p><label for="order-quantity">訂購數量</label><input type="number" id="order-quantity" name="order-quantity" min="1" required></p>
+        <fieldset><legend>配送方式</legend>
+          <input type="radio" id="delivery-home" name="delivery-method" value="home" required><label for="delivery-home">宅配（方式待確認）</label>
+          <input type="radio" id="delivery-pickup" name="delivery-method" value="pickup"><label for="delivery-pickup">其他方式（待確認）</label>
+        </fieldset>
+        <fieldset><legend>付款方式</legend>
+          <input type="radio" id="payment-transfer" name="payment-method" value="transfer" required><label for="payment-transfer">付款方式待確認</label>
+          <input type="radio" id="payment-other" name="payment-method" value="other"><label for="payment-other">其他方式待確認</label>
+        </fieldset>
+        <p><label for="order-notes">顧客備註</label><textarea id="order-notes" name="order-notes" rows="4"></textarea></p>
+        <button type="submit">檢查訂購資料</button>
+      </form>
+      <section id="order-summary-result" aria-live="polite" aria-labelledby="order-summary-result-heading" hidden>
+        <h3 id="order-summary-result-heading">前端訂購摘要</h3>
+        <p id="order-summary-result-text"></p>
+        <p>目前為網站展示與前端操作功能，尚未連接正式訂單系統。</p>
+      </section>
+    </section>
+    <section class="image-feature" aria-labelledby="brand-heading">
+      <h2 id="brand-heading">把信仰融入日常</h2>
+      <p>規劃以經文與信仰主題為靈感的文創禮品。商品設計、製作方式與供應資訊待確認。</p>
+      <figure class="image-feature__visual">
+        <picture>
+          <source type="image/jpeg" srcset="image/banners/optimized/img-02.jpg">
+          <img src="image/banners/img-02.png" alt="閱讀者在書店選書，旁邊木桌擺有書籍、十字造型擺飾與杯具" width="1680" height="944" loading="lazy" decoding="async">
+        </picture>
+      </figure>
+    </section>
+    <section aria-labelledby="custom-service-heading"><h2 id="custom-service-heading">客製化服務說明</h2><p>請提供商品類型、文字與需求資訊；是否可製作、製作數量、交期與報價需由品牌確認。<a href="order-service.html#custom-order">前往客製化專區提出需求</a>。</p></section>
+  </main>
+  <footer><p>Shalom777｜文創商品價格與庫存為前端初始資料，未連接即時庫存服務。</p><p><a href="order-service.html">客製化專區</a>｜<a href="about.html#contact">聯絡我們</a></p><p>© Shalom777。保留所有權利。</p></footer>
+</body>
+</html>

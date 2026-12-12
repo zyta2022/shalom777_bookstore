@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>書籍查詢｜Shalom777</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header><p><a href="index.html">Shalom777｜基督教二手書與福音文創</a></p>
+    <button class="menu-toggle" type="button" data-menu-toggle aria-controls="site-navigation" aria-expanded="false">開啟導覽</button>
+    <nav class="site-nav" id="site-navigation" aria-label="主要導覽"><ul>
+      <li><a href="index.html">首頁</a></li>
+      <li><a href="brand-story.html">品牌故事</a></li>
+      <li><a href="authors.html">作者介紹</a></li>
+      <li><a href="book-search.html" aria-current="page">書籍查詢</a></li>
+      <li><a href="gifts.html">福音文創</a></li>
+      <li><a href="rare-books.html">絕版書協尋</a></li>
+      <li><a href="order-service.html">客製化專區</a></li>
+      <li><a href="budget-cart.html">購物車</a></li>
+    </ul></nav>
+  </header>
+  <main>
+    <h1>書籍查詢</h1>
+    <section class="book-catalog__search" aria-labelledby="search-heading">
+      <h2 id="search-heading">搜尋著作</h2>
+      <p>可依書名、作者名稱或關鍵字搜尋，並搭配分類及排序條件篩選結果。</p>
+      <form id="book-filter-form">
+        <div class="book-filter__field book-filter__field--search">
+          <label for="book-search">書名、作者或關鍵字</label>
+          <input type="search" id="book-search" name="book-search">
+        </div>
+        <div class="book-filter__field">
+          <label for="book-category">書籍分類</label>
+          <select id="book-category" name="book-category">
+            <option value="">全部分類</option>
+            <option value="theology">神學</option>
+            <option value="devotion">靈修</option>
+            <option value="bible">聖經研究</option>
+            <option value="faith">信仰生活</option>
+            <option value="literature">基督教文學</option>
+            <option value="other">其他</option>
+          </select>
+        </div>
+        <div class="book-filter__field">
+          <label for="book-sort">排序方式</label>
+          <select id="book-sort" name="book-sort">
+            <option value="default">預設排序</option>
+            <option value="price-asc">價格由低至高（示意）</option>
+            <option value="price-desc">價格由高至低（示意）</option>
+            <option value="featured">推薦商品優先</option>
+          </select>
+        </div>
+        <button type="submit">搜尋書籍</button>
+        <button type="reset">清除搜尋</button>
+      </form>
+    </section>
+    <section id="book-list" class="book-catalog" aria-labelledby="list-heading">
+      <h2 id="list-heading">搜尋結果</h2>
+      <p id="book-result-status" role="status" aria-live="polite">現有書名與封面取自專案素材；價格、出版社、品況及供應資訊待確認。</p>
+      <noscript><p>請啟用 JavaScript 以使用書籍搜尋、分類、排序及互動商品卡片。</p></noscript>
+    </section>
+    <p class="author-catalog__notice">書籍商品資料、價格與可供數量僅供前端操作示意，不代表實際售價或庫存。</p>
+  </main>
+  <footer>
+    <p>Shalom777｜以作者與著作探索信仰閱讀。</p>
+    <p><a href="authors.html">作者介紹</a>｜<a href="order-service.html">客製化專區</a>｜<a href="about.html#contact">聯絡我們</a></p>
+    <p>© Shalom777。保留所有權利。</p>
+  </footer>
+</body>
+</html>
